@@ -188,7 +188,7 @@
     "typescript": "5.7.2",
     "unorm": "1.6.0",
     "webdriverio": "9.16.0",
-    "webpack": "5.95.0",
+    "webpack": "5.104.1",
     "webpack-bundle-analyzer": "4.4.2",
     "webpack-cli": "5.1.4",
     "webpack-dev-server": "5.1.0"
